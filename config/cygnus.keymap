@@ -13,11 +13,6 @@
     flavor = "balanced";
 };
 
-&sk {
-    release-after-ms = <2000>;
-    quick-release;
-};
-
 &lt {
     tapping-term-ms = <350>;
     flavor = "balanced";
@@ -58,35 +53,29 @@
         };
     };
 
-    combos { compatible = "zmk,combos"; };
-
     macros {
         up5: up5 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp UP_ARROW &kp UP &kp UP_ARROW &kp UP_ARROW &kp UP_ARROW>;
-            label = "UP5";
         };
 
         down5: down5 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp DOWN &kp DOWN_ARROW &kp DOWN &kp DOWN_ARROW &kp DOWN_ARROW>;
-            label = "DOWN5";
         };
 
         up10: up10 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp UP_ARROW &kp UP &kp UP_ARROW &kp UP_ARROW &kp UP_ARROW &kp UP &kp UP_ARROW &kp UP_ARROW &kp UP_ARROW &kp UP_ARROW>;
-            label = "UP10";
         };
 
         down10: down10 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp DOWN &kp DOWN_ARROW &kp DOWN &kp DOWN_ARROW &kp DOWN_ARROW &kp DOWN &kp DOWN &kp DOWN &kp DOWN &kp DOWN>;
-            label = "DOWN10";
         };
     };
 

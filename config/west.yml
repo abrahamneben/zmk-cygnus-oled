@@ -7,8 +7,8 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: feat/pointers-move-scroll
+      revision: bc75de59f74e9913c810ab358e4d26cdfebfb157 # feat/pointers-move-scroll, 2024-08-03
       import: app/west.yml
   self:
     path: config
-    
+

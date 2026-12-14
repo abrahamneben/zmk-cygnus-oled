@@ -7,4 +7,4 @@ on:
 
 jobs:
   build:
-    uses: petejohanson/zmk/.github/workflows/build-user-config.yml@core/zephyr-3.5-update
+    uses: petejohanson/zmk/.github/workflows/build-user-config.yml@31c673d11651761c3ce84ea7a8a96e6b90462730 # core/zephyr-3.5-update, 2024-02-09
